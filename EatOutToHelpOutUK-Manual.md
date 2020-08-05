@@ -6,7 +6,7 @@ This is to provide a step-by-step manual on how to use the code at the start to 
 The first thing you want to do is to check the information on the official government website (https://www.tax.service.gov.uk/eat-out-to-help-out/find-a-restaurant/?_ga=2.4603571.1850882643.1596374356-556899206.1586462775) by inputting your post code to look at the list of restaurants participating in this scheme. I will use the postcode "L39 4QP" for demonstration purposes in this example. Results obtained shows 80 restaurants within 5 miles of L39 4QP!
 
 ### 2) Saving information from that site to .txt format
-Now, we will have to use the code from the code file "exampletemplate" located in the repo and run through a python platform to extract the "Name" and "Address" of the participating eateries into a .txt file. I usually find the file by just pressing my Windows key and search for the document "L394QP", moving it to somewhere accessible.
+Now, we will have to use the code from the code file "EatOutToHelpOut.py" located in the repo and run through a python platform to extract the "Name" and "Address" of the participating eateries into a .txt file. I usually find the file by just pressing my Windows key and search for the document "L394QP", moving it to somewhere accessible.
 
 ### 3) Converting .txt into .xlsx
 Open a new Excel document, go to the "Open" tab, search for the .txt file and open it. A new small window "Text Import Wizard" will appear. You need to:
