@@ -1,3 +1,8 @@
+# Welcome to the EatOutToHelpOutUK wiki!  (Version 1.3, 8 Aug 2020, 1631 GMT+1)
+
+Government site updated the url link from "https://www.tax.service.gov.uk/eat-out-to-help-out/find-a-restaurant/results?postcode=l39+4qp" to "https://www.tax.service.gov.uk/eat-out-to-help-out/find-a-restaurant/results?lookup=l39+4qp", thus requiring a minor change in the code.
+
+***
 # Welcome to the EatOutToHelpOutUK wiki!  (Version 1.2, 5 Aug 2020, 0426 GMT+1)
 
 ### 1) Source of Data
